@@ -13,7 +13,7 @@
 ## Leyes aplicadas
 
 - **Fitts:** boton Agregar grande (44px o mas) y junto al campo.
-- **Hick:** una sola accion principal y una sola accion por nota.
+- **Hick:** las categorías se agrupan en "Estudios" y "Personal" para elegir más rápido.
 - **Miller:** la pantalla se divide en dos bloques: "Nueva nota" y "Mis notas".
 
 ## Antes

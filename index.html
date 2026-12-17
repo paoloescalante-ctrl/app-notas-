@@ -8,17 +8,38 @@
 </head>
 <body>
   <main class="tarjeta">
+    <img class="banner" src="img/banner.png" alt="Libreta para tomar notas">
     <h1>App Notas</h1>
+
 
     <section>
       <h2>Nueva nota</h2>
       <form id="formulario">
-        <label for="nota">Escribe tu nota</label>
-        <div class="fila">
-          <input id="nota" type="text" autocomplete="off">
-          <button id="agregar" type="submit" disabled>Agregar</button>
-        </div>
-      </form>
+  <label for="titulo">Título (opcional)</label>
+  <input id="titulo" type="text" autocomplete="off">
+
+  <label for="fecha">Fecha límite (opcional)</label>
+  <input id="fecha" type="date">
+
+  <label for="categoria">Categoría</label>
+  <select id="categoria">
+    <option>General</option>
+    <optgroup label="Estudios">
+      <option>Tarea</option>
+      <option>Examen</option>
+    </optgroup>
+    <optgroup label="Personal">
+      <option>Compras</option>
+      <option>Recordatorio</option>
+    </optgroup>
+  </select>
+
+  <label for="nota">Escribe tu nota</label>
+  <div class="fila">
+    <input id="nota" type="text" autocomplete="off">
+    <button id="agregar" type="submit" disabled>Agregar</button>
+  </div>
+</form>
     </section>
 
     <p id="mensaje" role="status"></p>

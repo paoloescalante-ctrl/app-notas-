@@ -23,7 +23,11 @@ formulario.addEventListener("submit", function (evento) {
 
   const item = document.createElement("li");
   const contenido = document.createElement("span");
-  contenido.textContent = texto;
+  const titulo = document.getElementById("titulo").value.trim();
+  const categoria = document.getElementById("categoria").value;
+  const fecha = document.getElementById("fecha").value.split("-").reverse().join("/");
+  const detalle = fecha ? categoria + " · " + fecha : categoria;
+  contenido.textContent = [titulo, texto, detalle].filter(Boolean).join("\n");
 
   const eliminar = document.createElement("button");
   eliminar.type = "button";
@@ -43,7 +47,7 @@ formulario.addEventListener("submit", function (evento) {
   item.append(contenido, eliminar);
   lista.appendChild(item);
 
-  campo.value = "";
+  formulario.reset();
   agregar.disabled = true;
   eliminada = null;
   deshacer.hidden = true;
