@@ -2,13 +2,34 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>App Notas</title>
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <h1>App Notas</h1>
-  <input id="nota" placeholder="Escribe una nota">
-  <button onclick="agregar()">Agregar</button>
-  <ul id="lista"></ul>
+  <main class="tarjeta">
+    <h1>App Notas</h1>
+
+    <section>
+      <h2>Nueva nota</h2>
+      <form id="formulario">
+        <label for="nota">Escribe tu nota</label>
+        <div class="fila">
+          <input id="nota" type="text" autocomplete="off">
+          <button id="agregar" type="submit" disabled>Agregar</button>
+        </div>
+      </form>
+    </section>
+
+    <p id="mensaje" role="status"></p>
+    <button id="deshacer" type="button" hidden>Deshacer</button>
+
+    <section>
+      <h2>Mis notas</h2>
+      <p id="vacio">Aún no tienes notas.</p>
+      <ul id="lista"></ul>
+    </section>
+  </main>
   <script src="app.js"></script>
 </body>
 </html>
